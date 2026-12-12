@@ -1,0 +1,23 @@
+{
+  "name": "email-sending-function-as-a-service",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "tsc",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "nodemailer": "^6.10.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.1",
+    "@types/node": "^22.13.10",
+    "@types/nodemailer": "^6.4.17",
+    "typescript": "^5.8.2"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}
