@@ -1,0 +1,1 @@
+# email-sending-function-as-a-service
